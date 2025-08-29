@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background-image: url("https://mrwallpaper.com/images/high/vibrant-snake-game-challenge-0r8mpi8r1ik79ktu.jpg");
+  background-repeat: no-repeat;            /* show only one image */
+  background-position: center center;     /* center the image */
+  background-size: cover;                 /* scale to cover the viewport */
+  background-attachment: fixed;           /* optional: image stays fixed */
+  /* fallback solid faint green in case image fails */
+  background-color: #e4f7e4;
+}
+
+.game-container {
+  
+  background-color: #4b7e4bf1;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.score-board {
+  color: #fff;
+  text-align: center;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+#board {
+  background: rgba(204, 244, 197, 0.852);
+  width: 90vmin;
+  height: 90vmin;
+  display: grid;
+  border: 4px solid #01180a;
+  border-radius: 8px;
+  grid-template-rows: repeat(18, 1fr);
+  grid-template-columns: repeat(18, 1fr);
+}
+
+/* Distinct rounded snake and head */
+.head {
+  background: radial-gradient(circle at 50% 50%, #0b5216, #0c8336);
+  border-radius: 50%;
+  box-shadow: 0 0 8px #040c05;
+}
+
+.snake {
+  background: radial-gradient(circle at 50% 50%, #66ff66, #00aa00);
+  border-radius: 50%;
+}
+
+/* Different colored round food */
+.food {
+  background: radial-gradient(circle at 50% 50%, #ffa500, #ff4500);
+  border-radius: 50%;
+  box-shadow: inset 0 0 6px #ff4500;
+}
